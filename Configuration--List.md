@@ -22,7 +22,7 @@
 |connectionTestTimeout             |seconds:max time to get valid test result          |3                                   |  
 |connectionTestInterval            |milliseconds:connections valid assume time after last activity,if borrowed,not need test during the duration                   |500                               |  
 |forceCloseUsingOnClear            |using connections forced close indicator on pool clear|false                            |
-|delayTimeForNextClear             |milliseconds:delay time for next loop to clear,when<code>forceCloseUsingOnClear</code> is true and exists using connections                 |3000                                |                   
+|delayTimeForNextClear             |milliseconds:delay time for next loop to clear,when<code>forceCloseUsingOnClear</code> is false and exists using connections                 |3000                                |                   
 |idleCheckTimeInterval             |milliseconds:interval time to run timer check task|6000                                |
 |connectionFactoryClassName        |raw JDBC connection factory class name            |empty                               |
 |enableJmx                         |boolean indicator,true:register dataSource to jmx |false                               | 
