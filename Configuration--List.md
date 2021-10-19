@@ -18,12 +18,12 @@
 |maxWait                           |milliseconds:max wait time to get one connection from pool|8000                |
 |idleTimeout                       |milliseconds:max idle time of connections,when reach,then close them and remove from pool|18000|                             
 |holdTimeout                       |milliseconds:max no-use time of borrowed connections,when reach,then return them to pool by forced close           |18000                             |  
-|connectionTestSql                 |connection valid test sql on borrowed              |SELECT 1                            |  
-|connectionTestTimeout             |seconds:max time to get valid test result          |3                                   |  
-|connectionTestInterval            |milliseconds:connections valid assume time after last activity,if borrowed,not need test during the duration                   |500                               |  
+|validTestSql                      |connection valid test sql on borrowed              |SELECT 1                            |  
+|validTestTimeout                  |seconds:max time to get valid test result          |3                                   |  
+|validAssumeTime                   |milliseconds:connections valid assume time after last activity,if borrowed,not need test during the duration                   |500                               |  
 |forceCloseUsingOnClear            |using connections forced close indicator on pool clear|false                            |
-|delayTimeForNextClear             |milliseconds:delay time for next loop to clear,when<code>forceCloseUsingOnClear</code> is false and exists using connections                 |3000                                |                   
-|idleCheckTimeInterval             |milliseconds:interval time to run timer check task|6000                                |
+|delayTimeForNextClear             |milliseconds:delay time for next loop to clear,when<code>forceCloseUsingOnClear</code> is false and exists using connections                  |3000                                |                   
+|timerCheckInterval                |milliseconds:interval time to run timer check task|18000                               |
 |connectionFactoryClassName        |raw JDBC connection factory class name            |empty                               |
 |enableJmx                         |boolean indicator,true:register dataSource to jmx |false                               | 
 |enableConfigLog                   |boolean indicator,true:print config item info on pool starting|false                   | 
@@ -50,12 +50,12 @@
 |maxWait                           |连接借用等待最大时间(毫秒)                |8000                                |
 |idleTimeout                       |连接闲置最大时间(毫秒)                    |18000                               |  
 |holdTimeout                       |连接被持有不用最大允许时间(毫秒)           |18000                               |  
-|connectionTestSql                 |连接有效性测试SQL语句                     |SELECT 1                            |  
-|connectionTestTimeout             |连接有效性测试超时时间(秒)                 |3                                   |  
-|connectionTestInterval            |连接测试的间隔时间(毫秒)                   |500                                 |  
+|validTestSql                      |连接有效性测试SQL语句                     |SELECT 1                            |  
+|validTestTimeout                  |连接有效性测试超时时间(秒)                 |3                                   |  
+|validAssumeTime                   |连接测试的间隔时间(毫秒)                   |500                                 |  
 |forceCloseUsingOnClear            |是否直接关闭使用中连接                     |false                               |
 |delayTimeForNextClear             |延迟清理的时候时间（毫秒）                 |3000                                |                   
-|idleCheckTimeInterval             |闲置扫描线程间隔时间(毫秒)                 |6000                                |
+|timerCheckInterval                |闲置扫描线程间隔时间(毫秒)                 |18000                               |
 |connectionFactoryClassName        |自定义的JDBC连接工作类名                   |空                                  |
 |enableJmx                         |JMX监控支持开关                           |false                               | 
 |enableConfigLog                   |是否打印配置信息                           |false                               | 
